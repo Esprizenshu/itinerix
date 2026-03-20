@@ -1,0 +1,68 @@
+# ============================================================
+# Itinerix — .gitignore
+# ============================================================
+
+# WordPress core (nunca versionar el core de WP)
+wordpress/
+wp-admin/
+wp-includes/
+wp-login.php
+wp-blog-header.php
+wp-comments-post.php
+wp-cron.php
+wp-links-opml.php
+wp-load.php
+wp-mail.php
+wp-settings.php
+wp-signup.php
+wp-trackback.php
+xmlrpc.php
+license.txt
+readme.html
+
+# Configuración con credenciales
+wp-config.php
+wp-config-local.php
+.env
+.env.local
+.env.production
+
+# Uploads (archivos subidos por usuarios — no van en Git)
+wp-content/uploads/
+
+# Plugins de terceros (solo versionar los nuestros)
+wp-content/plugins/*/
+!wp-content/plugins/itinerix-cotizador-saas/
+!wp-content/plugins/itinerix-registro/
+
+# Temas de terceros
+wp-content/themes/*/
+!wp-content/themes/itinerix-theme/
+
+# Cache y archivos generados
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backup-db/
+wp-content/advanced-cache.php
+wp-content/wp-cache-config.php
+*.log
+
+# Dependencias
+vendor/
+node_modules/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Compilados
+*.min.js.map
+dist/
+
+# Archivos de deploy temporal
+deploy_key
+*.pem
